@@ -1,0 +1,17 @@
+/* Excel Yükle butonuna özel stil */
+button[id$='excelUploadButtonButton'].sapMBtn {
+  background-color: #74d7d3e0 !important; /* yeşil */
+  color: rgb(102, 59, 103) !important;
+  border-radius: 8px;
+  border: #4edab4 !important;
+}
+
+/* Hover efekti */
+button[id$='excelUploadButtonButton'].sapMBtn:hover {
+  background-color: #7e1a79b1 !important;
+}
+
+/* Aktif tıklama efekti */
+button[id$='excelUploadButtonButton'].sapMBtn:active {
+  background-color: #ccc611 !important;
+}

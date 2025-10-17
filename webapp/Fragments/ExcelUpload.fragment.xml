@@ -1,0 +1,18 @@
+
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:u="sap.ui.unified">
+    <Dialog id="uploadDialogSet2" title="Excel Upload" titleAlignment="Auto"  contentWidth="400px" contentHeight="13%" stretch="false">
+        <content>
+            <!-- VBox ile tam ortalama -->
+            <VBox justifyContent="Center" alignItems="Center"  class="sapUiNoContentPadding">
+            <Label ></Label>
+                            <u:FileUploader id="setUpload" name="myFileUpload" buttonText="Dosya Seç"
+                    uploadUrl="upload/" tooltip="Excel dosyanızı yükleyin" />
+            </VBox>
+        </content>
+        <buttons>
+            <Button text="Şablon" press="onTempDownload" icon="sap-icon://download-from-cloud" type="Default" />
+            <Button text="İçe aktar" press="onUploadPress" icon="sap-icon://upload-to-cloud" type="Emphasized" class="excelImportButton" />
+            <Button text="Cancel" press="onCloseDialog" icon="sap-icon://cancel" type="Transparent" />
+        </buttons>
+    </Dialog>
+</core:FragmentDefinition>
